@@ -19,7 +19,7 @@ Offensive & Application Security Professional
 
 I'm a Cybersecurity Professional focusing primarily on application/product security engineering and penetration testing. I have been in hacking and security since 2009, and I have experience working for a company and the government professionally since 2017. I have talked about various topics on information security as a keynote speaker and educator since 2013 and provide practical cybersecurity online courses, training, seminars, and workshops. I have been skilled in PHP programming and web development since 2011, database management, and GNU/Linux system administration.  
 <br>
-Currently, I'm building application security (AppSec) programs with the DevSecOps initiative at Batam Indonesia Free Zone Authority (BIFZA) as part of the secure software development processes and aiding with vulnerability management across all of our internal and external surfaces, including active monitoring of digital assets. In my free time, I have helped identify and exploit security vulnerabilities in various global companies and organizations, such as Cisco, Salesforce, Gojek, PUBG, ABB, MTN Group, government sites, and more.
+Currently, I'm building application security (AppSec) programs with the DevSecOps initiative at Batam Indonesia Free Zone Authority (BIFZA) as part of the secure software development processes and aiding with vulnerability management across all of our internal and external surfaces, including active monitoring of digital assets. In my free time, I have helped identify and exploit security vulnerabilities in various global companies and organizations, such as Meta/Facebook, Pinterest, Gojek, government sites, and more.
 
 ## Core Competencies
 Web Application Penetration Testing, Web Application Security, Application Security Engineering, Vulnerability Assessment & Management, GNU/Linux System Administration, Cybersecurity Training/Mentoring, and Community Building.
@@ -83,7 +83,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 `2021-present`
 **Independent Security Researcher**, *various VDP & BBP*
 
-- Security research on various Vulnerability Disclosure Program (VDP), Bug Bounty Program (BBP), and platforms such as HackerOne, Bugcrowd, and YesWeHack. I found security vulnerabilities recognized by Meta/Facebook, Cisco, Pinterest, Salesforce, Gojek, PUBG, government sites, and more.
+- Security research on various Vulnerability Disclosure Program (VDP), Bug Bounty Program (BBP), and platforms such as HackerOne, Bugcrowd, and YesWeHack. I found security vulnerabilities recognized by Meta/Facebook, Pinterest, Gojek, government sites, and more.
 
 `2013-present`
 **Cyber Security Educator**, *various edutech platform, event, and private 1-on-1*

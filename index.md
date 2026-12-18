@@ -17,9 +17,9 @@ Offensive & Application Security Professional
 
 ## Summary
 
-I'm a Cybersecurity Professional focusing primarily on application/product security engineering and penetration testing. I have been in hacking and security since 2009, and I have experience working for a company and the government professionally for the past seven years. I have talked about various topics on information security as a keynote speaker and educator since 2013 and provide practical cybersecurity online courses, training, seminars, and workshops. I have been skilled in PHP programming and web development since 2011, database management, and GNU/Linux system administration.  
+I'm a Cybersecurity Professional focusing primarily on application/product security engineering and penetration testing. I have been in hacking and security since 2009, and I have experience working for a company and the government professionally since 2017. I have talked about various topics on information security as a keynote speaker and educator since 2013 and provide practical cybersecurity online courses, training, seminars, and workshops. I have been skilled in PHP programming and web development since 2011, database management, and GNU/Linux system administration.  
 <br>
-Currently, I'm building application security (AppSec) programs with the DevSecOps initiative at Batam Indonesia Free Zone Authority (BIFZA) as part of the secure software development processes and aiding with vulnerability management across all of our internal and external surfaces, including active monitoring of digital assets. In my free time, I have helped identify and exploit security vulnerabilities in various global companies and organizations, such as Cisco, Salesforce, Gojek, PUPG, ABB, MTN Group, government sites, and more.
+Currently, I'm building application security (AppSec) programs with the DevSecOps initiative at Batam Indonesia Free Zone Authority (BIFZA) as part of the secure software development processes and aiding with vulnerability management across all of our internal and external surfaces, including active monitoring of digital assets. In my free time, I have helped identify and exploit security vulnerabilities in various global companies and organizations, such as Cisco, Salesforce, Gojek, PUBG, ABB, MTN Group, government sites, and more.
 
 ## Core Competencies
 Web Application Penetration Testing, Web Application Security, Application Security Engineering, Vulnerability Assessment & Management, GNU/Linux System Administration, Cybersecurity Training/Mentoring, and Community Building.
@@ -30,7 +30,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 <a href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXfrfxKNBaTQtsO4LEkC5wpoeGtt0IuPm6PC+NcaschK8stSVX7B8y1WMWQ9HOAP1ezIqpKnYRCKA26hcHTCc2XA="><i class="fas fa-certificate"></i> **Certified Network Security Practitioner (CNSP)**</a>, *The SecOps Group*
 
 `2024`
-<a href="https://certs.ine.com/ab60416f-3662-4c8a-bfd4-caf017ed427d"><i class="fas fa-certificate"></i> **Web application Penetration Tester eXtreme (eWPTX)**</a>, *INE*
+<a href="https://certs.ine.com/ab60416f-3662-4c8a-bfd4-caf017ed427d"><i class="fas fa-certificate"></i> **Web Application Penetration Tester eXtreme (eWPTX)**</a>, *INE*
 
 `2023`
 <a href="https://www.credly.com/badges/7a41936a-f7c7-409c-a8ed-cb0222895c76"><i class="fas fa-certificate"></i> **CompTIA PenTest+**</a>, *(expired) CompTIA*
@@ -64,7 +64,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - The dibimbing.id Cyber Security Bootcamp is an online training program designed to equip you with comprehensive skills in cybersecurity, covering topics from Networking Fundamentals, Cryptography, Penetration Testing, to Defensive Security.
 
 `2022-present`
-**Cybersecurity Analyst, Application Security Engineer**, *BIFZA - Batam Indonesia Free Zone Authority*
+**Cyber Security Analyst, Offensive Application Security Engineer**, *BIFZA - Batam Indonesia Free Zone Authority*
 
 - Building a scalable application security program with a DevSecOps initiative that helps BIFZA deliver more high-quality secure products/applications.
 - Nurturing agile secure SDLC practices to ensure resilient and secure software development.
@@ -76,7 +76,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - Lead research and development efforts in security and hacking, staying at the forefront of emerging threats and technologies.
 
 `2021-present`
-**Founder, Security Researcher & Consultant**, *hackerotodidak.com*
+**Founder, Cybersecurity Consultant & Mentor**, *hackerotodidak.com*
 
 - Cybersecurity consultancy and education services. Providing vulnerability assessment, web application penetration testing, application security program building, DevSecOps implementation, cybersecurity education, training, and mentoring.
 
@@ -189,7 +189,7 @@ How I accidentally found my PII leaked on the internet caused by security issues
 <a href="https://www.instagram.com/p/CImEjZHFFfY/">**Hack Yourself Before Others Do! Introduction to Offensive Cybersecurity**</a>, *Keynote Speaker - Rainusa & Surabaya Hacker Link*
 
 `2020`
-<a href="https://www.instagram.com/p/B_eOSGBFlfa/">**Belajar Linux? Apa Ada Untungnya?"**</a>, *Keynote Speaker - Belajar & Berbagi (B&B) Batam Linux User Group (BLUG)*
+<a href="https://www.instagram.com/p/B_eOSGBFlfa/">**Belajar Linux? Apa Ada Untungnya?**</a>, *Keynote Speaker - Belajar & Berbagi (B&B) Batam Linux User Group (BLUG)*
 
 `2018`
 <a href="https://kepri.polri.go.id/">**Cybersecurity Awareness Pada Pelaksanaan Pemilu 2019**</a>, *Keynote Speaker - Local Police Department (POLDA Batam)*

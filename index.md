@@ -116,7 +116,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - Delivered two days of full Cybersecurity Training with high-quality materials for several corporate IT staff.
 
 `2019-2022`
-**Application Engineer, Security Champion**, *BIFZA - Batam Indonesia Free Zone Authority*
+**Web Developer, Security Champion**, *BIFZA - Batam Indonesia Free Zone Authority*
 
 - Observe, synthesize, theorize, explore, design, develop, test, implement, improve, scale-up application at BIFZA.
 - Building a Security Champions program to bridge security gaps between development, operations, and security departments.
@@ -124,7 +124,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - Providing assistance with penetration testing across both our internal and external surfaces, including actively monitoring digital assets.
 
 `2017-2019`
-**Full-stack Developer & Lead Software Engineer**, *PT Indonesia Villajaya*
+**Web Programmer, Programmer Supervisor**, *PT Indonesia Villajaya (Villa Corp)*
 
 - Lead and manage a team of programmers, coach and guide the development of the team members, share knowledge, motivate and inspire others to generate new ideas, estimate time to accomplish programming tasks and commit to meeting all objectives.
 - Build customized Enterprise Resource Planning (ERP) system, Point of Sales (POS), recruitment online, and other web-based application systems, system integration, API, etc.

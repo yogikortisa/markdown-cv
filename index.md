@@ -83,7 +83,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 `2021-present`
 **Independent Security Researcher**, *various VDP & BBP*
 
-- Security research on various Vulnerability Disclosure Program (VDP), Bug Bounty Program (BBP), and platforms such as HackerOne, Bugcrowd, and YesWeHack. I found security vulnerabilities recognized by Meta/Facebook, Cisco, Pinterest, Salesforce, Gojek, PUPG, government sites, and more.
+- Security research on various Vulnerability Disclosure Program (VDP), Bug Bounty Program (BBP), and platforms such as HackerOne, Bugcrowd, and YesWeHack. I found security vulnerabilities recognized by Meta/Facebook, Cisco, Pinterest, Salesforce, Gojek, PUBG, government sites, and more.
 
 `2013-present`
 **Cyber Security Educator**, *various edutech platform, event, and private 1-on-1*

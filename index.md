@@ -54,7 +54,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 <a href="https://multimatics.co.id/academy/program/fcns-foresec-certified-in-networking-security"><i class="fas fa-certificate"></i> **FORESEC Certified Network Security (FCNS)**</a>, *FORESEC*
 
 `2013-2017`
-<a href="https://www.polibatam.ac.id/d4-multimedia-dan-jaringan/"><i class="fas fa-user-graduate"></i> **Bachelor of Applied Science (BASc), Multimedia Networking, GPA: 3.64**</a>, *State Polytechnic of Batam*
+<a href="https://www.polibatam.ac.id/d4-multimedia-dan-jaringan/"><i class="fas fa-user-graduate"></i> **Bachelor of Applied Science in Informatics, GPA: 3.64**</a>, *State Polytechnic of Batam*
 
 ## Experiences
 

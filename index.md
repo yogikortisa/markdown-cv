@@ -124,7 +124,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - Providing assistance with penetration testing across both our internal and external surfaces, including actively monitoring digital assets.
 
 `2017-2019`
-**Web Programmer, Programmer Supervisor**, *PT Indonesia Villajaya (Villa Corp)*
+**Programmer Supervisor, Web Programmer**, *PT Indonesia Villajaya (Villa Corp)*
 
 - Lead and manage a team of programmers, coach and guide the development of the team members, share knowledge, motivate and inspire others to generate new ideas, estimate time to accomplish programming tasks and commit to meeting all objectives.
 - Build customized Enterprise Resource Planning (ERP) system, Point of Sales (POS), recruitment online, and other web-based application systems, system integration, API, etc.

@@ -33,13 +33,13 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 <a href="https://certs.ine.com/ab60416f-3662-4c8a-bfd4-caf017ed427d"><i class="fas fa-certificate"></i> **Web application Penetration Tester eXtreme (eWPTX)**</a>, *INE*
 
 `2023`
-<a href="https://www.credly.com/badges/7a41936a-f7c7-409c-a8ed-cb0222895c76"><i class="fas fa-certificate"></i> **CompTIA PenTest+**</a>, *CompTIA*
+<a href="https://www.credly.com/badges/7a41936a-f7c7-409c-a8ed-cb0222895c76"><i class="fas fa-certificate"></i> **CompTIA PenTest+**</a>, *(expired) CompTIA*
 
 `2022`
 <a href="https://www.linkedin.com/posts/yogikortisa_certified-appsec-practitioner-cap-activity-7014173470565556224-0vWK"><i class="fas fa-certificate"></i> **Certified AppSec Practitioner (CAP)**</a>, *The SecOps Group*
 
 `2022`
-<a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=c+HhMJEVMMws6pVjDythjV4BTpDQIiNc9v8OqzXXiwk="><i class="fas fa-certificate"></i> **Certified Network Defender (CND)**</a>, *EC-Council*
+<a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=c+HhMJEVMMws6pVjDythjV4BTpDQIiNc9v8OqzXXiwk="><i class="fas fa-certificate"></i> **Certified Network Defender (CND)**</a>, *(expired) EC-Council*
 
 `2020`
 <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=s9kZuS7yOE41g5ZAOjDW1qUO0SYS5GWO8FHkpNyNARg="><i class="fas fa-certificate"></i> **Certified Ethical Hacker (CEH) Practical**</a>, *(expired) EC-Council*
@@ -64,7 +64,7 @@ Web Application Penetration Testing, Web Application Security, Application Secur
 - The dibimbing.id Cyber Security Bootcamp is an online training program designed to equip you with comprehensive skills in cybersecurity, covering topics from Networking Fundamentals, Cryptography, Penetration Testing, to Defensive Security.
 
 `2022-present`
-**IT Security Analyst, Application Security Engineer**, *BIFZA - Batam Indonesia Free Zone Authority*
+**Cybersecurity Analyst, Application Security Engineer**, *BIFZA - Batam Indonesia Free Zone Authority*
 
 - Building a scalable application security program with a DevSecOps initiative that helps BIFZA deliver more high-quality secure products/applications.
 - Nurturing agile secure SDLC practices to ensure resilient and secure software development.
@@ -148,6 +148,9 @@ How I accidentally found my PII leaked on the internet caused by security issues
 
 
 ## Talks
+
+`2026`
+<a href="https://www.youtube.com/watch?v=7Xe8j_INQoE">**HACKBOT VS HACKBOT: Hack Your Own Systems Before AI Attackers Do!**</a>, *Keynote Speaker - HackPoint × Hacker Otodidak*
 
 `2025`
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7329362572632121344/">**Cybersecurity Through Community: Responsible Disclosure, Ethical Hacking, OWASP, and Open Source**</a>, *Panelist - Cybersecurity Panel Discussion: Zero Trust by Batam IT Security (BITS), BatamDev, and BSSN*
